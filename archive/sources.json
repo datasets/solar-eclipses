@@ -1,0 +1,282 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/eclipse_besselian_from_mysqldump2.csv",
+      "bytes": 5952576,
+      "sha256": "44460be3ed5a5c69a7627af6ffa875c82c70872f067e2907d20b49068e792b44",
+      "name": "eclipse_besselian_from_mysqldump2.csv"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html",
+      "bytes": 31533,
+      "sha256": "923dacef9a7d39012c576cf4ac8c938713a746a617604bbc4914348b20971322"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1999--1900.html",
+      "bytes": 105469,
+      "sha256": "2c816860792df669c7b46f8561adb848d476657c7c1a2f25e737b45e83dfb24d"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1899--1800.html",
+      "bytes": 110477,
+      "sha256": "f10f34d47abe8b646081931c58c6cc7ac3e1009079e1b16dfb88e855745d6dd0"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1799--1700.html",
+      "bytes": 111536,
+      "sha256": "542d43c78434dc5b04e9dca4b5df847bceef174c916ffd8452d79388af229083"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1699--1600.html",
+      "bytes": 106070,
+      "sha256": "1946572802f6fabf3d533ea71a8e7d16489014da09844971c77fa1b98fec2dfe"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1599--1500.html",
+      "bytes": 104552,
+      "sha256": "242f28207f6cf9b6d47adf1e1a817ffbb2ea843528e904c3508d2ed08f0fc319"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1499--1400.html",
+      "bytes": 104700,
+      "sha256": "2338cce2f349fd2a508a6f6f5f2910bc6776025d4abc065c5d0b2d88f0fbe6e5"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1399--1300.html",
+      "bytes": 107864,
+      "sha256": "2e5a6af2381886b45f97125ef2ceac84e305ba7866bb175c66ca3b3e27b5bf36"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1299--1200.html",
+      "bytes": 112554,
+      "sha256": "44a523fa4039ae8c6915ef254e76bf3af68fdf3b919b624f2917d63b6cd2f141"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1199--1100.html",
+      "bytes": 113399,
+      "sha256": "cc65699fc2919d9347928286a7dd8dbe47670b9035bd75e789c80dad7b823cbb"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-1099--1000.html",
+      "bytes": 108852,
+      "sha256": "866b1898bb7aab11b25cf33d9f5206d4497e236c0f9306e738453eae3285657d"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0999--0900.html",
+      "bytes": 103975,
+      "sha256": "1e6f10afe3390740a7213e66a155387722a15fc78371b9b8e239e02965d32b54"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0899--0800.html",
+      "bytes": 103918,
+      "sha256": "b8ee0927eb26a75934c95b3cd94e52ad86c84204ad29fe54a3db25b27ad47cff"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0799--0700.html",
+      "bytes": 107502,
+      "sha256": "f30bf3508c87e34524ae77dcee89a0e56daadf25bcbd1cbbd9ca82907b9aa085"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0699--0600.html",
+      "bytes": 113188,
+      "sha256": "8e1a892301e6fedb45b79015bd7d5acab690ec3870f121d45d5a4dd2f40977d1"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0599--0500.html",
+      "bytes": 113956,
+      "sha256": "fbfe378c2a5b5c30be04886c81a45fec62d2b5708e7bdd9db44d86c5b6106679"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0499--0400.html",
+      "bytes": 109651,
+      "sha256": "d3737bf221b0c354e517d57390ee0a6692843f8ff5feef20aa2c094d0f8bc101"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0399--0300.html",
+      "bytes": 103986,
+      "sha256": "643b021510e0d566e15ded0700ff3a46d2dd3191d7f736953edd4fc64be763db"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0299--0200.html",
+      "bytes": 104125,
+      "sha256": "887873cd0a227f2951c9b35e6cbfad8d884d9390c14d1efdb653eff339d6b49e"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0199--0100.html",
+      "bytes": 108273,
+      "sha256": "b071a0894719c78df4b506c164d8876b8863fa4e36a9fd5482032a933015d373"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE-0099-0000.html",
+      "bytes": 112041,
+      "sha256": "5063fe92d1e1786fca49ac566777041e4feda55deb9fe84771cb389825b2afda"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0001-0100.html",
+      "bytes": 110402,
+      "sha256": "c31a617f5d66f53b2482fc8c9a5a38b5f1b17260b9abc482b9eae7f3460ea597"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0101-0200.html",
+      "bytes": 107169,
+      "sha256": "a8ccb04706a604752e4927b29907afceaf5352521953ae9523d18090f29d3173"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0201-0300.html",
+      "bytes": 103570,
+      "sha256": "34506587710b632a0fbac1d3f0a8dfb8952a2a2914b6f709b4b81a7d50bcba23"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0301-0400.html",
+      "bytes": 102273,
+      "sha256": "a453f3b048980b886bf7b198ab899a97701c82b35abf9417d54b2d6de820d504"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0401-0500.html",
+      "bytes": 105892,
+      "sha256": "15c4a72e71eefa0011bbb55a281e4b14bd110b4269e3035c414e582ac42226ef"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0501-0600.html",
+      "bytes": 111473,
+      "sha256": "c1ea0afd551f556d2f5e7181f72d066b73012891f1cd03f449ff614ff7c02f4b"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0601-0700.html",
+      "bytes": 111664,
+      "sha256": "19f359c3d986f3fc5603d536cf57d2135002204e3204f226fec8bf0afed11da9"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0701-0800.html",
+      "bytes": 106037,
+      "sha256": "998ab3fb3f90a99f279aa46f5f8a5acca7e136e629499509fb9868dd8fa4c2d1"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0801-0900.html",
+      "bytes": 101859,
+      "sha256": "956b0b181725290b535fd9d2cedc78021ed896c80a79decd1e32a00d1619d01e"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE0901-1000.html",
+      "bytes": 103937,
+      "sha256": "008a4e5d7c760f346435f38e1787b894156ba8739e26faf2a5720ec177ec42d7"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1001-1100.html",
+      "bytes": 108741,
+      "sha256": "90f51615116237cbe407201b009c163b0eb70775684ef1fc48c6ad7ca27cc04d"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1101-1200.html",
+      "bytes": 111366,
+      "sha256": "1b7a6c0ae9ecd909bed2b58d1d64a94da9bef41215eaf6863374c6551bb0ca02"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1201-1300.html",
+      "bytes": 110318,
+      "sha256": "05a687e94985613fd569945ccf277b49a7b541a70e1d7f0adeff9c67e3248727"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1301-1400.html",
+      "bytes": 104807,
+      "sha256": "f4695772a98b1cecf5a2c08b38cbf98217746f8b092b23c9dd3b6bfac3c8b280"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1401-1500.html",
+      "bytes": 102138,
+      "sha256": "a21f322cd5f2df0b781c1d860d90f91f0d9e6db2099e278ee0ce0e20c1a925cc"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1501-1600.html",
+      "bytes": 104503,
+      "sha256": "5ce0b29108c519a637d744bbc75b812f345f37d0dcb11c9b7fbda22469e3071c"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1601-1700.html",
+      "bytes": 110888,
+      "sha256": "fe715ec1c0cfd76dac49c9f98243aa058d14d6a40f3ce87d562c11f1e3779bd7"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1701-1800.html",
+      "bytes": 111669,
+      "sha256": "7441b8551f0e9aa133485e75416954f4f7ad2da2b202a3066f2344f8bd7e5998"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1801-1900.html",
+      "bytes": 109015,
+      "sha256": "fad2174dd56b9c663db73975a83bedc1136a4bb3a79248f6ff0fcab9f51a848f"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE1901-2000.html",
+      "bytes": 129405,
+      "sha256": "1daf90d8b3f1763a09b45cc0d838150fc09edbef711fe1be80f2e0c0d8f6d5ff"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2001-2100.html",
+      "bytes": 127736,
+      "sha256": "a9c08f5b4b51d5c85ccfa18d8bfccd98ec8a7d93f06e2d40691943b4105acf9e"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2101-2200.html",
+      "bytes": 106565,
+      "sha256": "ab4ce2a70cd658daf1aa932ea978ec35785101ecf35ef448738e05f07a9bc313"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2201-2300.html",
+      "bytes": 110872,
+      "sha256": "be6f3baf8d4270130681529d99075a157a3966a13511213d5135308aeaf2cbc5"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2301-2400.html",
+      "bytes": 111020,
+      "sha256": "f9aa0c96c68c1499b86e7f5dd42baacb8556541ffdf0b5b9e34c95949ecf0894"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2401-2500.html",
+      "bytes": 107271,
+      "sha256": "fd75f5ca083bb25455dd2b39c34878b6cd7147a45005601b3c11d7bcdaac9b36"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2501-2600.html",
+      "bytes": 102955,
+      "sha256": "c9f6891662fad9c7dfaea703119c6af553ac7b0ba8a8be16ad8f037dc61375ad"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2601-2700.html",
+      "bytes": 103909,
+      "sha256": "4a50b4c26ae28da8759ce3ddd72f888620e22dd3111d2d95913a4c48fdceb817"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2701-2800.html",
+      "bytes": 108250,
+      "sha256": "1c7021846a5cc366ef25ef1ed7c0f3fd232f06e9675cd74bdee564a1e083b14e"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2801-2900.html",
+      "bytes": 110610,
+      "sha256": "5fc9b93afced87c217f3526f61a0d08f294f974339d1b71887c4b38b09260694"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SE2901-3000.html",
+      "bytes": 107756,
+      "sha256": "38f866f3a11870a810625b35425a3423685bfc3df4a93e80ac5986144644ab2a"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html",
+      "bytes": 33310,
+      "sha256": "088ec4689e1b6c1987833443483b559d2081d484716af79ff862b3cfebdbc79e"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2031.html",
+      "bytes": 33343,
+      "sha256": "0c78a5313342482d9c962880f9b498ee3b1a6720e83572095962b94e990861b2"
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2041.html",
+      "bytes": 34060,
+      "sha256": "e6d79e7344861aa3ba79d6705c599f5ad5ececd946e5f76dd86de86398dd7be8"
+    }
+  ]
+}

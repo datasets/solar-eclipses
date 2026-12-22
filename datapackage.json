@@ -1,0 +1,831 @@
+{
+  "name": "solar-eclipses",
+  "title": "Solar Eclipses: Dates, Types and Durations",
+  "description": "Every solar eclipse from 2000 BC to AD 3000: when, where, what type and how long it lasts. The total eclipse of August 2027 lasts more than six minutes, the longest until 2114.",
+  "keywords": [
+    "solar eclipse dates",
+    "list of solar eclipses",
+    "total solar eclipse",
+    "annular eclipse",
+    "next total solar eclipse",
+    "2027 solar eclipse",
+    "longest solar eclipse",
+    "saros",
+    "nasa eclipse catalog",
+    "astronomy data"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US Public Domain (NASA asks for a set acknowledgement)",
+      "path": "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NASA Goddard Space Flight Center, Five Millennium Catalog of Solar Eclipses (Fred Espenak and Jean Meeus)",
+      "path": "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-23"
+  },
+  "status": "enriched",
+  "resources": [
+    {
+      "path": "data/eclipses.csv",
+      "name": "eclipses",
+      "title": "Every solar eclipse, 2000 BC to AD 3000",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "catalog_number"
+        ],
+        "fields": [
+          {
+            "name": "catalog_number",
+            "type": "integer",
+            "description": "NASA's catalogue number, 1 to 11,898 in date order.",
+            "constraints": {
+              "required": true,
+              "minimum": 1,
+              "maximum": 11898
+            }
+          },
+          {
+            "name": "date",
+            "type": "string",
+            "description": "Date of greatest eclipse in Terrestrial Dynamical Time, as in NASA's catalogue: year-month-day. Julian calendar up to 4 October 1582, Gregorian after. Year 0 is 1 BC, so -0584 is 585 BC.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year, counted as astronomers do: 0 is 1 BC and -1999 is 2000 BC.",
+            "constraints": {
+              "required": true,
+              "minimum": -1999,
+              "maximum": 3000
+            }
+          },
+          {
+            "name": "month",
+            "type": "integer",
+            "description": "Month, 1 to 12.",
+            "constraints": {
+              "required": true,
+              "minimum": 1,
+              "maximum": 12
+            }
+          },
+          {
+            "name": "day",
+            "type": "integer",
+            "description": "Day of the month.",
+            "constraints": {
+              "required": true,
+              "minimum": 1,
+              "maximum": 31
+            }
+          },
+          {
+            "name": "year_name",
+            "type": "string",
+            "description": "The same year as historians write it, such as 585 BC or AD 2027.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "time_td",
+            "type": "string",
+            "description": "Time of greatest eclipse in Terrestrial Dynamical Time, the even time scale astronomers use, HH:MM:SS.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "delta_t_seconds",
+            "type": "number",
+            "description": "Delta T: seconds to take off Dynamical Time to get Universal Time. An estimate for the distant past and a forecast for the future.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "date_ut",
+            "type": "string",
+            "description": "Date of greatest eclipse in Universal Time, worked out here from the three columns before it. Can be a day earlier than date.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "time_ut",
+            "type": "string",
+            "description": "Time of greatest eclipse in Universal Time (near enough GMT), worked out here, HH:MM:SS.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Total: the Moon covers the whole Sun. Annular: a ring of Sun is left. Hybrid: total along part of the path and annular along the rest. Partial: only part of the Sun is covered anywhere.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Total",
+                "Annular",
+                "Hybrid",
+                "Partial"
+              ]
+            }
+          },
+          {
+            "name": "type_code",
+            "type": "string",
+            "description": "NASA's code: T, A, H or P, then for some a second character. b, m, e: first, middle or last of its Saros series. n, s: no northern or southern edge to the path. +, -: no centre line, and no northern or southern edge. 2: hybrid that begins total and ends annular. 3: the reverse.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "path",
+            "type": "string",
+            "description": "Full: the path has a centre line and both edges. One edge: a centre line, but part of the shadow misses the Earth. No centre line: only the rim of the shadow touches the Earth. Blank for partial eclipses.",
+            "constraints": {
+              "enum": [
+                "Full",
+                "One edge",
+                "No centre line"
+              ]
+            }
+          },
+          {
+            "name": "magnitude",
+            "type": "number",
+            "description": "Partial eclipses: the share of the Sun's diameter covered. Others: the Moon's apparent diameter divided by the Sun's, so above 1 is total.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "gamma",
+            "type": "number",
+            "description": "How far the centre of the Moon's shadow passes from the centre of the Earth, in Earth radii; north positive. Near 0 is a direct hit.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of the point of greatest eclipse, degrees, south negative.",
+            "constraints": {
+              "required": true,
+              "minimum": -90,
+              "maximum": 90
+            }
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of the point of greatest eclipse, degrees, west negative.",
+            "constraints": {
+              "required": true,
+              "minimum": -180,
+              "maximum": 180
+            }
+          },
+          {
+            "name": "sun_altitude",
+            "type": "number",
+            "description": "Height of the Sun above the horizon at that point, degrees. 0 for partial eclipses and those with no centre line.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 90
+            }
+          },
+          {
+            "name": "sun_azimuth",
+            "type": "number",
+            "description": "Compass direction of the Sun at that point, degrees clockwise from north.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 360
+            }
+          },
+          {
+            "name": "path_width_km",
+            "type": "number",
+            "description": "Width at greatest eclipse of the path where the eclipse is total or annular, kilometres. Blank for partial eclipses and where part of the path misses the Earth.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "duration_seconds",
+            "type": "number",
+            "description": "How long the eclipse is total or annular on the centre line at greatest eclipse, seconds. Blank for partial eclipses and where the centre line misses the Earth.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "saros_number",
+            "type": "integer",
+            "description": "Saros series: eclipses in the same series come about 18 years and 11 days apart and look alike.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "saros_position",
+            "type": "string",
+            "description": "First, Middle or Last where NASA marks the eclipse as such in its Saros series. Blank for the rest.",
+            "constraints": {
+              "enum": [
+                "First",
+                "Middle",
+                "Last"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/next-total-eclipses.csv",
+      "name": "next-total-eclipses",
+      "title": "Total solar eclipses from 2027 to 2050, with the places in the path",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of greatest eclipse, Universal Time. The local date can be a day either side.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "time_ut",
+            "type": "string",
+            "description": "Time of greatest eclipse, Universal Time, HH:MM:SS.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Date and up to three of the places in the path, for the chart.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "duration_seconds",
+            "type": "number",
+            "description": "How long the eclipse is total or annular on the centre line at greatest eclipse, seconds. Blank for partial eclipses and where the centre line misses the Earth.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "where_total",
+            "type": "string",
+            "description": "Places NASA names in the path of the total eclipse, with its abbreviations written out. May not be every country.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of the point of greatest eclipse, degrees, south negative.",
+            "constraints": {
+              "required": true,
+              "minimum": -90,
+              "maximum": 90
+            }
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of the point of greatest eclipse, degrees, west negative.",
+            "constraints": {
+              "required": true,
+              "minimum": -180,
+              "maximum": 180
+            }
+          },
+          {
+            "name": "path_width_km",
+            "type": "number",
+            "description": "Width at greatest eclipse of the path where the eclipse is total or annular, kilometres. Blank for partial eclipses and where part of the path misses the Earth.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "saros_number",
+            "type": "integer",
+            "description": "Saros series: eclipses in the same series come about 18 years and 11 days apart and look alike.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/total-eclipses.csv",
+      "name": "total-eclipses",
+      "title": "The total eclipses only, for the chart",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "catalog_number"
+        ],
+        "fields": [
+          {
+            "name": "catalog_number",
+            "type": "integer",
+            "description": "NASA's catalogue number, 1 to 11,898 in date order.",
+            "constraints": {
+              "required": true,
+              "minimum": 1,
+              "maximum": 11898
+            }
+          },
+          {
+            "name": "date",
+            "type": "string",
+            "description": "Date of greatest eclipse in Terrestrial Dynamical Time, as in NASA's catalogue: year-month-day. Julian calendar up to 4 October 1582, Gregorian after. Year 0 is 1 BC, so -0584 is 585 BC.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year, counted as astronomers do: 0 is 1 BC and -1999 is 2000 BC.",
+            "constraints": {
+              "required": true,
+              "minimum": -1999,
+              "maximum": 3000
+            }
+          },
+          {
+            "name": "year_name",
+            "type": "string",
+            "description": "The same year as historians write it, such as 585 BC or AD 2027.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "duration_seconds",
+            "type": "number",
+            "description": "How long the eclipse is total or annular on the centre line at greatest eclipse, seconds. Blank for partial eclipses and where the centre line misses the Earth.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of the point of greatest eclipse, degrees, south negative.",
+            "constraints": {
+              "required": true,
+              "minimum": -90,
+              "maximum": 90
+            }
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of the point of greatest eclipse, degrees, west negative.",
+            "constraints": {
+              "required": true,
+              "minimum": -180,
+              "maximum": 180
+            }
+          },
+          {
+            "name": "path_width_km",
+            "type": "number",
+            "description": "Width at greatest eclipse of the path where the eclipse is total or annular, kilometres. Blank for partial eclipses and where part of the path misses the Earth.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "saros_number",
+            "type": "integer",
+            "description": "Saros series: eclipses in the same series come about 18 years and 11 days apart and look alike.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/eclipses-by-century.csv",
+      "name": "eclipses-by-century",
+      "title": "Number of eclipses of each type per century",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "first_year"
+        ],
+        "fields": [
+          {
+            "name": "first_year",
+            "type": "integer",
+            "description": "First year of the century, counted as astronomers do (-1999 is 2000 BC).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "last_year",
+            "type": "integer",
+            "description": "Last year of the century, counted the same way.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "century",
+            "type": "string",
+            "description": "The same years as historians write them.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "description": "Total eclipses.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "annular",
+            "type": "integer",
+            "description": "Annular eclipses.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "hybrid",
+            "type": "integer",
+            "description": "Hybrid eclipses.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "partial",
+            "type": "integer",
+            "description": "Partial eclipses.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "all_eclipses",
+            "type": "integer",
+            "description": "All eclipses.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "next-total-eclipses",
+      "title": "August 2027 brings the longest total eclipse of the next two decades: 6 minutes 23 seconds",
+      "description": "Total solar eclipses from 2027 to 2050, with some of the places in the path and how long the Sun stays covered at the point of greatest eclipse. None lasts longer than 2027's until June 2114. A sixteenth, in April 2043, only clips the edge of the Earth, in north-eastern Russia, and NASA gives no length for it.",
+      "resources": [
+        "next-total-eclipses"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 430,
+        "transform": [
+          {
+            "filter": "isValid(datum.duration_seconds) && datum.duration_seconds !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.duration_seconds)",
+            "as": "s"
+          },
+          {
+            "calculate": "datum.s / 60",
+            "as": "m"
+          },
+          {
+            "calculate": "floor(round(datum.s) / 60) + ' min ' + (round(datum.s) % 60) + ' s'",
+            "as": "lab"
+          },
+          {
+            "calculate": "time(toDate(datum.date))",
+            "as": "t"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "label",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "t",
+              "op": "min",
+              "order": "ascending"
+            },
+            "axis": {
+              "labelLimit": 260,
+              "ticks": false,
+              "domain": false
+            }
+          },
+          "x": {
+            "field": "m",
+            "type": "quantitative",
+            "title": "Minutes the Sun is fully covered",
+            "scale": {
+              "domain": [
+                0,
+                7.6
+              ],
+              "nice": false
+            },
+            "axis": {
+              "values": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "format": "d",
+              "grid": false
+            }
+          }
+        },
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.s > 380",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              },
+              "tooltip": [
+                {
+                  "field": "label",
+                  "title": "Eclipse"
+                },
+                {
+                  "field": "lab",
+                  "title": "Length"
+                },
+                {
+                  "field": "where_total",
+                  "title": "Total in"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "total-eclipse-lengths",
+      "title": "Only 44 total eclipses in 5,000 years last more than 7 minutes, and the longest is in 2186",
+      "description": "Each dot is one total solar eclipse, from 2000 BC to AD 3000, placed by how long the Sun stays covered at the point of greatest eclipse. The dark dots last more than seven minutes. The last of those was in June 1973 and the next is in June 2150. In July 2186 the Sun will be covered for 7 minutes 29 seconds.",
+      "resources": [
+        "total-eclipses"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "filter": "isValid(datum.duration_seconds) && datum.duration_seconds !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.duration_seconds)",
+            "as": "s"
+          },
+          {
+            "calculate": "datum.s / 60",
+            "as": "m"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "floor(round(datum.s) / 60) + ' min ' + (round(datum.s) % 60) + ' s'",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.date + ' (' + datum.year_name + ')'",
+            "as": "when"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "scale": {
+              "domain": [
+                -2050,
+                3050
+              ],
+              "nice": false
+            },
+            "axis": {
+              "values": [
+                -1999,
+                -999,
+                1,
+                1000,
+                2000,
+                3000
+              ],
+              "labelExpr": "datum.value > 0 ? 'AD ' + datum.value : (1 - datum.value) + ' BC'",
+              "grid": false
+            }
+          },
+          "y": {
+            "field": "m",
+            "type": "quantitative",
+            "title": "Minutes the Sun is fully covered",
+            "scale": {
+              "domain": [
+                0,
+                8
+              ],
+              "nice": false
+            },
+            "axis": {
+              "values": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "format": "d"
+            }
+          }
+        },
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        },
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.s < 420"
+              }
+            ],
+            "mark": {
+              "type": "circle",
+              "size": 9,
+              "opacity": 0.75,
+              "color": "#b6bcc6"
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "when",
+                  "title": "Date"
+                },
+                {
+                  "field": "lab",
+                  "title": "Length"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.s >= 420"
+              }
+            ],
+            "mark": {
+              "type": "circle",
+              "size": 34,
+              "opacity": 1,
+              "color": "#111827"
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "when",
+                  "title": "Date"
+                },
+                {
+                  "field": "lab",
+                  "title": "Length"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.s > 449"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dy": -11,
+              "color": "#111827",
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "text": {
+                "value": "2186: 7 min 29 s"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

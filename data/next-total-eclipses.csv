@@ -1,0 +1,17 @@
+date,time_ut,label,duration_seconds,where_total,latitude,longitude,path_width_km,saros_number
+2027-08-02,10:06:34,"2 Aug 2027: Spain, Egypt, Saudi Arabia",382.6,"Morocco, Spain, Algeria, Libya, Egypt, Saudi Arabia, Yemen, Somalia",25.5,33.2,257.7,136
+2028-07-22,02:55:23,"22 Jul 2028: Australia, New Zealand",309.7,"Australia, New Zealand",-15.58,126.72,230.2,146
+2030-11-25,06:50:19,"25 Nov 2030: South Africa, Australia",223.5,"Botswana, South Africa, Australia",-43.61,71.24,169.3,133
+2033-03-30,18:01:16,"30 Mar 2033: Alaska, Russia",157,"eastern Russia, Alaska",71.32,-155.81,781.1,120
+2034-03-20,10:17:25,"20 Mar 2034: Nigeria, Egypt, India",249.3,"Nigeria, Cameroon, Chad, Sudan, Egypt, Saudi Arabia, Iran, Afghanistan, Pakistan, India, China",16.06,22.24,159.1,130
+2035-09-02,01:55:25,"2 Sep 2035: China, Korea, Japan",174.2,"China, Korea, Japan, Pacific",29.09,158.04,116.3,145
+2037-07-13,02:39:13,"13 Jul 2037: Australia, New Zealand",238.4,"Australia, New Zealand",-24.76,139.08,200.6,127
+2038-12-26,00:58:46,"26 Dec 2038: Australia, New Zealand",138.1,"Australia, New Zealand, South Pacific",-40.28,163.95,95.2,142
+2039-12-15,16:22:21,15 Dec 2039: Antarctica,111.4,Antarctica,-80.86,172.77,379.8,152
+2041-04-30,11:50:55,"30 Apr 2041: Angola, Uganda, Kenya",110.5,"Angola, Congo, Uganda, Kenya, Somalia",-9.62,12.19,71.6,129
+2042-04-20,02:16:04,"20 Apr 2042: Malaysia, Philippines",291,"Malaysia, Indonesia, Philippines, North Pacific",26.95,137.31,210.4,139
+2043-04-09,18:56:22,9 Apr 2043: Russia,,north-eastern Russia,61.31,151.96,,149
+2044-08-23,01:15:34,"23 Aug 2044: Greenland, Canada, Montana",123.8,"Greenland, northern Canada, Montana, North Dakota",64.34,-120.45,452.7,126
+2045-08-12,17:41:10,"12 Aug 2045: USA, Haiti, Brazil",365.7,"southern USA, Haiti, Dominican Republic, Venezuela, Guyana, French Guiana, Suriname, Brazil",25.91,-78.54,255.6,136
+2046-08-02,10:19:43,"2 Aug 2046: Brazil, Angola, South Africa",291.3,"Brazil, Angola, eastern Namibia, Botswana, South Africa, Eswatini, southern Mozambique",-12.73,15.18,206,146
+2048-12-05,15:33:55,"5 Dec 2048: Chile, Argentina, Botswana",207.6,"Chile, Argentina, Namibia, Botswana",-46.13,-56.37,160.3,133
